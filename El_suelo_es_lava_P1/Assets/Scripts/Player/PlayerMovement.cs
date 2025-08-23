@@ -7,6 +7,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float jumpForce, moveForce, rotationSpeed;
     public bool isGround = false;
 
+    
+
     private void Start()
     {
 
